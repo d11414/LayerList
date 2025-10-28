@@ -81,7 +81,7 @@ const map = new Map({
   layers: [grupoClase, grupoTPS],
 });
 
-// 📍 CENTRAR EN CHIAPAS, CAMPECHE Y TABASCO
+// CENTRAR EN CHIAPAS, CAMPECHE Y TABASCO
 const view = new MapView({
   container: "viewDiv",
   map: map,
@@ -168,3 +168,4 @@ view.when(() => {
 
   view.ui.add(layerList, "top-right");
 });
+
